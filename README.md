@@ -31,6 +31,7 @@ Our vision is to build the world’s most powerful no-code development platform 
   - [Example usage](https://github.com/virat21/wf-vue-vite-app/blob/support-for-live-reload/vite-dev.config.js)
 - [webflow-app-monorepo](https://github.com/Web-Bae/webflow-app-monorepo) - Template monorepo for Hybrid Webflow Apps using Svelte + Vite for the Designer Extension, and Cloudflare + Honojs for the backend. Built by [web-bae](https://github.com/Web-Bae)
 - [Webflow App UI Kit 2.0](https://www.figma.com/community/file/1291823507081366246) - Figma UI Kit providing App Developers visual foundations from the Webflow Design System
+- [devpack Webflow tools](https://devpack.app/webflow-tools) - Free browser tools that generate Webflow clipboard data (`@webflow/XscpData`) to paste into the Designer: SVG to native elements, HTML & CSS to Webflow, Markdown and HTML to Rich Text, plus a clipboard inspector for elements that won't paste across browsers. Built by [devpack](https://devpack.app)
 
 ### Documentation
 
