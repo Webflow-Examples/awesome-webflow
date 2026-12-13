@@ -52,6 +52,7 @@ Our vision is to build the world’s most powerful no-code development platform 
 - [Webflow named Hubspot’s top marketing app in 2024](https://webflow.com/blog/webflow-hubspot-essential-app-for-marketers) - Discover how marketing teams can start unlocking greater power with Webflow and Hubspot
 - [Building beyond boundaries: Enhancing Webflow’s capabilities with Apps](https://webflow.com/blog/building-beyond-boundaries-apps-flowout) - Enterprise Partner, Flowout, enhances Webflow’s capabilities and expands its revenue streams by building Apps for Webflow
 - [Introducing the next generation of Webflow Apps](https://webflow.com/blog/webflow-apps) - Learn more about extending Webflow’s platform with Webflow Apps
+- [Many landing pages from the Webflow CMS API, without thin pages](https://www.kookies.io/blog/webflow-cms-api-landing-pages) - Using one Collection template and the CMS API to create landing pages in bulk: planning the collection, drafts and batch publishing, API limits, and keeping each page useful
 
 ## 🎥 Videos
 
