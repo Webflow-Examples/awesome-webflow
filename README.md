@@ -31,6 +31,8 @@ Our vision is to build the world’s most powerful no-code development platform 
   - [Example usage](https://github.com/virat21/wf-vue-vite-app/blob/support-for-live-reload/vite-dev.config.js)
 - [webflow-app-monorepo](https://github.com/Web-Bae/webflow-app-monorepo) - Template monorepo for Hybrid Webflow Apps using Svelte + Vite for the Designer Extension, and Cloudflare + Honojs for the backend. Built by [web-bae](https://github.com/Web-Bae)
 - [Webflow App UI Kit 2.0](https://www.figma.com/community/file/1291823507081366246) - Figma UI Kit providing App Developers visual foundations from the Webflow Design System
+- [Webflow limits reference](https://misharin.dev/webflow/limits) - Table of Webflow plan, CMS, Data API rate, localization and hosting limits. Each value links to the official Webflow page it was read from. Data also as [JSON](https://misharin.dev/data/webflow-limits.json) (CC BY 4.0). Built by [Iurii Misharin](https://misharin.dev)
+- [Webflow JSON-LD schema generator](https://misharin.dev/tools/schema-generator) - Free in-browser generator of JSON-LD for Webflow pages (Organization, LocalBusiness, Article, FAQ, Product, Event) to paste into page settings. Built by [Iurii Misharin](https://misharin.dev)
 
 ### Documentation
 
